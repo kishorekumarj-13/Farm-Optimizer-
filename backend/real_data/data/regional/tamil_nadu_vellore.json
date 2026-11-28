@@ -1,0 +1,519 @@
+{
+ "preset_id": "tamil_nadu_vellore",
+ "config": {
+  "state": "Tamil Nadu",
+  "frm": "2026-01-04",
+  "to": "2026-02-08",
+  "seed": 15,
+  "min_days": 5,
+  "min_absorption_kg": 300,
+  "max_mandi_km": 150,
+  "label": "Tamil Nadu mandis around Vellore, Jan-Feb 2026: tomato, onion, potato",
+  "hub": "Vellore Apmc",
+  "coords": [
+   [
+    "Vellore",
+    "Thirupathur Apmc",
+    12.4955,
+    78.573,
+    "approximate town centre, not from the portal"
+   ],
+   [
+    "Vellore",
+    "Gudiyatham(Uzhavar Sandhai )",
+    12.954,
+    78.871,
+    "approximate town centre, not from the portal"
+   ]
+  ],
+  "notes": [
+   "Two files merged: Vellore district has daily data (~36 days per mandi in this window); other districts have only 5 sampled days (all Sundays)",
+   "Thirupathur and Gudiyatham coordinates are approximate town centres added by hand (a few km uncertain)",
+   "Most yards are Uzhavar Sandhai (farmers' markets), so prices look retail-like; only Vellore, Thirupathur, Tindivanam and Ulundurpettai are APMC wholesale yards",
+   "Tamil Nadu yards are small (0.3-9 t/day per crop), so the farmer count is capped well below the other presets; thresholds lowered to 5 days and 0.3 t/day"
+  ]
+ },
+ "cleaning": {
+  "raw_rows_total": 96230,
+  "rows_in_state_window_supported_crops": 2784,
+  "dropped_price_unit_not_rs_per_quintal_or_kg": 0,
+  "dropped_modal_price_missing_or_nonpositive": 0,
+  "dropped_min_price_above_max_price": 0,
+  "dropped_modal_price_outside_min_max": 0,
+  "arrival_unit_unusable_rows (price kept, arrival ignored: Nos/Bundle...)": 0,
+  "dropped_price_outlier_vs_series_median": 0,
+  "arrival_spike_examples": [],
+  "dropped_arrival_spike_over_20x_series_median": 0,
+  "rows_after_cleaning": 2784
+ },
+ "usable_markets_in_state_window": 20,
+ "markets_dropped_no_or_invalid_coordinates": 129,
+ "markets_dropped_suspect_coordinates": [],
+ "shared_coordinate_warnings": [],
+ "series_dropped_implausible": [],
+ "series_dropped_tiny_capacity": [
+  "Ariyalur(Uzhavar Sandhai) onion: 0.24 t/day",
+  "Ariyalur(Uzhavar Sandhai) potato: 0.06 t/day",
+  "Ariyalur(Uzhavar Sandhai) tomato: 0.17 t/day",
+  "Jeyankondam (Uzhavar Sandhai ) onion: 0.04 t/day",
+  "Jeyankondam (Uzhavar Sandhai ) potato: 0.02 t/day",
+  "Jeyankondam (Uzhavar Sandhai ) tomato: 0.03 t/day",
+  "Sulur(Uzhavar Sandhai ) cauliflower: 0.17 t/day",
+  "Sulur(Uzhavar Sandhai ) onion: 0.23 t/day",
+  "Sulur(Uzhavar Sandhai ) potato: 0.27 t/day",
+  "Vedasanthur(Uzhavar Sandhai ) onion: 0.03 t/day",
+  "Kallakurichi(Uzhavar Sandhai ) cauliflower: 0.06 t/day",
+  "Kallakurichi(Uzhavar Sandhai ) potato: 0.25 t/day",
+  "Sankarapuram(Uzhavar Sandhai ) onion: 0.16 t/day",
+  "Sankarapuram(Uzhavar Sandhai ) potato: 0.16 t/day",
+  "Sankarapuram(Uzhavar Sandhai ) tomato: 0.18 t/day",
+  "Vadaseri Apmc cauliflower: 0.15 t/day",
+  "Mayiladuthurai(Uzhavar Sandhai ) cauliflower: 0.01 t/day",
+  "Mayiladuthurai(Uzhavar Sandhai ) onion: 0.20 t/day",
+  "Mayiladuthurai(Uzhavar Sandhai ) potato: 0.08 t/day",
+  "Mayiladuthurai(Uzhavar Sandhai ) tomato: 0.18 t/day",
+  "Paramathivelur(Uzhavar Sandhai ) cauliflower: 0.10 t/day",
+  "Paramathivelur(Uzhavar Sandhai ) onion: 0.18 t/day",
+  "Tiruchengode Apmc cauliflower: 0.15 t/day",
+  "Ammapet(Uzhavar Sandhai ) cauliflower: 0.04 t/day",
+  "Ammapet(Uzhavar Sandhai ) onion: 0.13 t/day",
+  "Tenkasi(Uzhavar Sandhai ) cauliflower: 0.04 t/day",
+  "Kumbakonam (Uzhavar Sandhai ) cauliflower: 0.17 t/day",
+  "Tiruvarur(Uzhavar Sandhai ) onion: 0.03 t/day",
+  "Tiruvarur(Uzhavar Sandhai ) tomato: 0.22 t/day",
+  "Valangaiman Apmc tomato: 0.08 t/day",
+  "Tiruppur (North) (Uzhavar Sandhai ) cauliflower: 0.20 t/day",
+  "Gudiyatham(Uzhavar Sandhai ) onion: 0.20 t/day",
+  "Gudiyatham(Uzhavar Sandhai ) potato: 0.06 t/day",
+  "Katpadi (Uzhavar Sandhai ) cauliflower: 0.20 t/day",
+  "Thirupathur Apmc potato: 0.28 t/day",
+  "Vellore Apmc cauliflower: 0.10 t/day",
+  "Tindivanam Apmc potato: 0.20 t/day",
+  "Ulundurpettai Apmc potato: 0.26 t/day"
+ ],
+ "capacity_imputation": {
+  "placeholder_series": 2,
+  "capacity_raised_to_peer_q1": 0,
+  "peer_q1_kg": {
+   "onion": 200,
+   "potato": 140,
+   "tomato": 200,
+   "cauliflower": 70
+  }
+ },
+ "hub": "Vellore Apmc",
+ "farmer_cluster_centre": [
+  12.954,
+  79.131125
+ ],
+ "mix_crops": [
+  "onion",
+  "potato",
+  "tomato"
+ ],
+ "mix_volume_kg": {
+  "onion": 6210.0,
+  "potato": 2700.0,
+  "tomato": 29890.0
+ },
+ "farmers_wanted_by_crop_after_absorption_cap": {
+  "onion": 4,
+  "potato": 2,
+  "tomato": 23
+ },
+ "assumptions": {
+  "min_days": 5,
+  "min_useful_absorption_kg": 300,
+  "n_target": 60,
+  "crop_absorption_share": 0.3,
+  "min_farmers_per_crop": 3,
+  "mean_lot_kg": 375.0,
+  "plausible_price_kg": [
+   2.0,
+   150.0
+  ],
+  "plausible_price_kg_by_crop": {
+   "mango": [
+    5.0,
+    400.0
+   ]
+  },
+  "plausible_max_arrival_kg": {
+   "spinach": 150000,
+   "cauliflower": 500000,
+   "mango": 1000000,
+   "tomato": 2500000,
+   "onion": 6000000,
+   "potato": 3000000
+  },
+  "cluster_radius_km": 18.0,
+  "village_crop_lean": 0.6,
+  "fleet_ratio": 1.5,
+  "seed": 15
+ },
+ "n_farmers": 27,
+ "fleet": {
+  "truck_2t": 1,
+  "reefer_5t": 1,
+  "reefer_2t": 2,
+  "reefer_van": 2
+ },
+ "produce_kg_by_refrigeration": {
+  "True": 8350.8,
+  "False": 999.1
+ },
+ "markets": [
+  {
+   "name": "Vellore Apmc",
+   "district": "Vellore",
+   "state": "Tamil Nadu",
+   "lat": 12.898444,
+   "lng": 79.131125,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 27.0,
+    "potato": 27.5,
+    "tomato": 21.0
+   },
+   "capacity_kg": {
+    "onion": 1300.0,
+    "potato": 650.0,
+    "tomato": 3800.0
+   },
+   "n_days": {
+    "onion": 35,
+    "potato": 33,
+    "tomato": 33
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "potato": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.83,
+    "potato": 0.52,
+    "tomato": 0.27
+   },
+   "capacity_is_placeholder": {
+    "onion": true,
+    "potato": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "potato": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 1300.0,
+    "potato": 650.0,
+    "tomato": 3800.0
+   }
+  },
+  {
+   "name": "Katpadi (Uzhavar Sandhai )",
+   "district": "Vellore",
+   "state": "Tamil Nadu",
+   "lat": 13.068051,
+   "lng": 79.264442,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 32.0,
+    "potato": 32.0,
+    "tomato": 25.0
+   },
+   "capacity_kg": {
+    "onion": 1700.0,
+    "potato": 1050.0,
+    "tomato": 1600.0
+   },
+   "n_days": {
+    "onion": 35,
+    "potato": 32,
+    "tomato": 32
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "potato": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.46,
+    "potato": 0.31,
+    "tomato": 0.84
+   },
+   "capacity_is_placeholder": {
+    "onion": false,
+    "potato": false,
+    "tomato": true
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "potato": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 1700.0,
+    "potato": 1050.0,
+    "tomato": 1600.0
+   }
+  },
+  {
+   "name": "Gudiyatham(Uzhavar Sandhai )",
+   "district": "Vellore",
+   "state": "Tamil Nadu",
+   "lat": 12.954,
+   "lng": 78.871,
+   "geocode_source": "approximate town centre, not from the portal",
+   "price": {
+    "tomato": 22.0
+   },
+   "capacity_kg": {
+    "tomato": 1200.0
+   },
+   "n_days": {
+    "tomato": 35
+   },
+   "last_date": {
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "tomato": 0.43
+   },
+   "capacity_is_placeholder": {
+    "tomato": false
+   },
+   "capacity_source": {
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "tomato": 1200.0
+   }
+  },
+  {
+   "name": "Vaniyampadi(Uzhavar Sandhai )",
+   "district": "Tirupathur",
+   "state": "Tamil Nadu",
+   "lat": 12.655148,
+   "lng": 78.60751,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 30.0,
+    "potato": 30.0,
+    "tomato": 25.0
+   },
+   "capacity_kg": {
+    "onion": 700.0,
+    "potato": 700.0,
+    "tomato": 9080.0
+   },
+   "n_days": {
+    "onion": 5,
+    "potato": 5,
+    "tomato": 5
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "potato": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.8,
+    "potato": 0.8,
+    "tomato": 0.2
+   },
+   "capacity_is_placeholder": {
+    "onion": false,
+    "potato": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "potato": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 700.0,
+    "potato": 700.0,
+    "tomato": 9080.0
+   }
+  },
+  {
+   "name": "Thirupathur Apmc",
+   "district": "Vellore",
+   "state": "Tamil Nadu",
+   "lat": 12.4955,
+   "lng": 78.573,
+   "geocode_source": "approximate town centre, not from the portal",
+   "price": {
+    "cauliflower": 30.0,
+    "onion": 34.0,
+    "tomato": 25.0
+   },
+   "capacity_kg": {
+    "cauliflower": 350.0,
+    "onion": 740.0,
+    "tomato": 6300.0
+   },
+   "n_days": {
+    "cauliflower": 36,
+    "onion": 36,
+    "tomato": 36
+   },
+   "last_date": {
+    "cauliflower": "2026-02-08",
+    "onion": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "cauliflower": 0.28,
+    "onion": 0.28,
+    "tomato": 0.19
+   },
+   "capacity_is_placeholder": {
+    "cauliflower": false,
+    "onion": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "cauliflower": "reported",
+    "onion": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "cauliflower": 350.0,
+    "onion": 740.0,
+    "tomato": 6300.0
+   }
+  },
+  {
+   "name": "Natrampalli(Uzhavar Sandhai )",
+   "district": "Tirupathur",
+   "state": "Tamil Nadu",
+   "lat": 12.4857205,
+   "lng": 78.5668739,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 27.5,
+    "potato": 32.5,
+    "tomato": 22.5
+   },
+   "capacity_kg": {
+    "onion": 550.0,
+    "potato": 300.0,
+    "tomato": 6180.0
+   },
+   "n_days": {
+    "onion": 5,
+    "potato": 5,
+    "tomato": 5
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "potato": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.6,
+    "potato": 0.6,
+    "tomato": 0.2
+   },
+   "capacity_is_placeholder": {
+    "onion": false,
+    "potato": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "potato": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 550.0,
+    "potato": 300.0,
+    "tomato": 6180.0
+   }
+  },
+  {
+   "name": "Tindivanam Apmc",
+   "district": "Viluppuram",
+   "state": "Tamil Nadu",
+   "lat": 12.244917,
+   "lng": 79.644162,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 27.5,
+    "tomato": 20.0
+   },
+   "capacity_kg": {
+    "onion": 900.0,
+    "tomato": 900.0
+   },
+   "n_days": {
+    "onion": 5,
+    "tomato": 5
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.4,
+    "tomato": 0.6
+   },
+   "capacity_is_placeholder": {
+    "onion": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 900.0,
+    "tomato": 900.0
+   }
+  },
+  {
+   "name": "Kallakurichi(Uzhavar Sandhai )",
+   "district": "Kallakurichi",
+   "state": "Tamil Nadu",
+   "lat": 11.738836,
+   "lng": 78.953557,
+   "geocode_source": "dataset",
+   "price": {
+    "onion": 35.0,
+    "tomato": 25.0
+   },
+   "capacity_kg": {
+    "onion": 320.0,
+    "tomato": 830.0
+   },
+   "n_days": {
+    "onion": 5,
+    "tomato": 5
+   },
+   "last_date": {
+    "onion": "2026-02-08",
+    "tomato": "2026-02-08"
+   },
+   "capacity_top_share": {
+    "onion": 0.4,
+    "tomato": 0.2
+   },
+   "capacity_is_placeholder": {
+    "onion": false,
+    "tomato": false
+   },
+   "capacity_source": {
+    "onion": "reported",
+    "tomato": "reported"
+   },
+   "capacity_reported_kg": {
+    "onion": 320.0,
+    "tomato": 830.0
+   }
+  }
+ ]
+}
